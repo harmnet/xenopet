@@ -174,7 +174,7 @@ app/
 
 - **角色动画帧**：来自 GitHub 粉丝项目 [iamlivehaha/DesktopPet_XenoBlade2](https://github.com/iamlivehaha/DesktopPet_XenoBlade2) 的 `assets/pyra`、`assets/mythra`（2300 KB 的 500×500 PNG，已转 WebP）。它的 `package.json` 写着 `license: UNLICENSED`；**仅供本机个人使用，不得公开分发或商用**。
 - **新增四位角色立绘**：2026-12-25 用 gpt-image-2 按角色设定生成的 1024×1024 Q 版立绘，rembg 去背后缩成 500×500。同样仅供本机个人使用。
-- **原声**：来自你本机的《异度神剑 2》RomFS（`~/xb2-build/work/extract/v917504/RomFS.img`）的 `/stream/voice/jp/11`（焰，143 条）和 `/stream/voice/jp/12`（光，135 条）；新角色用的是 `/stream/voice/jp/13`（尼亚）、`14`（白虎）、`15`（花 Poppi α）、`03`（虎）。全部 278 条原角色转录在 `原声/台词转录.json`；本应用现选了 135 条。角色 / 语音版权归 Nintendo / Monolith Soft。
+- **原声**：来自你本机的《异度神剑 2》RomFS（`~/xb2-build/work/extract/v917504/RomFS.img`）的 `/stream/voice/jp/11`（焰）、`12`（光）、`02`（尼亚，0.4.1 修正；之前误用了 13 = 覚醒ホムラ）、`14`（白虎）、`15`（花 Poppi α）、`03`（虎）。全部 278 条原角色转录在 `原声/台词转录.json`；本应用现选了 145 条（尼亚 31、光 27、焰 26、花 22、白虎 21、虎 18）。角色 / 语音版权归 Nintendo / Monolith Soft。
 - **设计灵感**：[Chingyim/Clack-Clack](https://github.com/Chingyim/Clack-Clack)（键鼠同步、换班、键名气泡、隐私模式等）。
 - **音频解码**：.nop (Nintendo Opus) 可按 [Nintendo-File-Formats 的文档](https://github.com/kinnay/Nintendo-File-Formats/blob/master/src/games/xc2/audio.md) 解析，再交给 libopus。
 - 这个项目是本机自用的非官方同人作品；原声和角色素材不要上传、发布或售卖。
