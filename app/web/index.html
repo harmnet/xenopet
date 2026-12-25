@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=430, initial-scale=1">
+  <title>焰光桌宠</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="char-pyra">
+<div id="stage">
+  <div id="glow"></div>
+  <div id="zzz" aria-hidden="true"><span>z</span><span>z</span><span>Z</span></div>
+  <div id="speech" class="speech" role="status" aria-live="polite">
+    <div class="speech-head"><span id="speechName">焰</span></div>
+    <div id="speechCn" class="speech-cn"></div>
+    <div id="speechJp" class="speech-jp"></div>
+  </div>
+  <div id="permission" class="permission hidden">
+    <div class="perm-title">最后一步：打开「输入监控」</div>
+    <div class="perm-sub">系统设置 → 隐私与安全性 → 输入监控 → 焰光桌宠</div>
+    <div class="perm-actions"><button id="permOpen">去设置</button><button id="permCheck">已开启，重试</button></div>
+  </div>
+  <div id="keyLayer" aria-hidden="true"></div>
+  <div id="petWrap">
+    <img id="pet" alt="焰光桌宠" draggable="false">
+    <div class="gaze-eye" id="gazeL"><img alt="" draggable="false"></div>
+    <div class="gaze-eye" id="gazeR"><img alt="" draggable="false"></div>
+  </div>
+  <div id="keyboard" aria-hidden="true"></div>
+  <div id="hint">拖动移动 · 右键菜单 · Ctrl+滚轮缩放 · 点她一下</div>
+  <div id="flash"></div>
+  <div id="toast" class="toast"></div>
+</div>
+<div id="ctxmenu" class="ctxmenu hidden" role="menu"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
